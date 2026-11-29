@@ -1,18 +1,18 @@
 {
-  "last_updated": "2026-11-28T18:43:35.654859+00:00",
-  "last_updated_et": "2026-11-28T14:43:35-04:00",
+  "last_updated": "2026-11-29T19:03:34.247938+00:00",
+  "last_updated_et": "2026-11-29T15:03:34-04:00",
   "season": "2026",
   "stale": true,
   "sources": {
     "fotmob": {
       "status": "ok",
-      "last_success": "2026-11-28T18:42:29.530303+00:00",
-      "records_fetched": 528,
+      "last_success": "2026-11-29T19:01:54.100826+00:00",
+      "records_fetched": 535,
       "error": null
     },
     "fotmob_standings": {
       "status": "ok",
-      "last_success": "2026-11-28T18:43:03.833563+00:00",
+      "last_success": "2026-11-29T19:02:30.878763+00:00",
       "records_fetched": 30,
       "error": null
     },
@@ -24,22 +24,22 @@
     },
     "fotmob_stats": {
       "status": "ok",
-      "last_success": "2026-11-28T18:43:17.318560+00:00",
+      "last_success": "2026-11-29T19:02:45.535089+00:00",
       "records_fetched": 873,
       "error": null
     },
     "transfermarkt": {
-      "status": "error",
-      "last_success": null,
-      "records_fetched": 0,
-      "error": "No transfers returned"
+      "status": "ok",
+      "last_success": "2026-11-29T19:03:10.074081+00:00",
+      "records_fetched": 179,
+      "error": null
     }
   },
   "module_counts": {
-    "league_scores_ft": 10,
-    "league_scores_sch": 5,
+    "league_scores_ft": 13,
+    "league_scores_sch": 7,
     "non_league_scores_ft": 1,
-    "non_league_scores_sch": 0,
+    "non_league_scores_sch": 1,
     "standings_east": 15,
     "standings_west": 15,
     "top_earners": 0,
