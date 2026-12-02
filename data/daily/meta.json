@@ -1,20 +1,20 @@
 {
-  "last_updated": "2026-11-30T23:57:54.340578+00:00",
-  "last_updated_et": "2026-11-30T19:57:54-04:00",
+  "last_updated": "2026-12-02T08:33:41.173198+00:00",
+  "last_updated_et": "2026-12-02T04:33:41-04:00",
   "season": "2026",
   "stale": true,
   "sources": {
     "fotmob": {
-      "status": "ok",
-      "last_success": "2026-11-30T23:56:41.716864+00:00",
-      "records_fetched": 538,
-      "error": null
+      "status": "error",
+      "last_success": null,
+      "records_fetched": 0,
+      "error": "No matches returned"
     },
     "fotmob_standings": {
-      "status": "ok",
-      "last_success": "2026-11-30T23:57:19.594870+00:00",
-      "records_fetched": 30,
-      "error": null
+      "status": "error",
+      "last_success": null,
+      "records_fetched": 0,
+      "error": "Empty standings"
     },
     "capology": {
       "status": "error",
@@ -23,25 +23,31 @@
       "error": "No salaries returned"
     },
     "fotmob_stats": {
-      "status": "ok",
-      "last_success": "2026-11-30T23:57:34.133873+00:00",
-      "records_fetched": 873,
-      "error": null
+      "status": "error",
+      "last_success": null,
+      "records_fetched": 0,
+      "error": "No player stats returned"
     },
     "transfermarkt": {
       "status": "error",
       "last_success": null,
       "records_fetched": 0,
       "error": "No transfers returned"
+    },
+    "sofascore": {
+      "status": "error",
+      "last_success": null,
+      "records_fetched": 0,
+      "error": "Empty standings"
     }
   },
   "module_counts": {
-    "league_scores_ft": 11,
-    "league_scores_sch": 10,
-    "non_league_scores_ft": 1,
-    "non_league_scores_sch": 1,
-    "standings_east": 15,
-    "standings_west": 15,
+    "league_scores_ft": 0,
+    "league_scores_sch": 0,
+    "non_league_scores_ft": 0,
+    "non_league_scores_sch": 0,
+    "standings_east": 0,
+    "standings_west": 0,
     "top_earners": 0,
     "young_players": 0
   },
